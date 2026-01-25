@@ -18,9 +18,9 @@ public class ShoppingCart {
     public int getTotalPriceWithoutDiscount() {
         int total = 0;
 
-        for (int i = 0; i < items.length; i++) {
-            if (items[i] != null) {
-                total = total + items[i].getPrice() * items[i].getAmount();
+        for (Food item : items) {
+            if (item != null) {
+                total += item.getPrice() * item.getAmount();
             }
         }
 

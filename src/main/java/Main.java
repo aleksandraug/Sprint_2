@@ -14,8 +14,10 @@ public class Main {
         Food[] items = {meat, redApples, greenApples};
         ShoppingCart cart = new ShoppingCart(items);
 
-        System.out.println("Общая сумма без скидки: " + cart.getTotalPriceWithoutDiscount());
-        System.out.println("Общая сумма со скидкой: " + cart.getTotalPriceWithDiscount());
-        System.out.println("Сумма вегетарианских без скидки: " + cart.getVegetarianTotalWithoutDiscount());
+        String message = String.format("Общая сумма без скидки: %d", cart.getTotalPriceWithoutDiscount());
+        System.out.println(message);
+        System.out.printf("Общая сумма со скидкой: %d%n", cart.getTotalPriceWithDiscount());
+        System.out.printf("Сумма вегетарианских без скидки: %d%n", cart.getVegetarianTotalWithoutDiscount());
+
     }
 }

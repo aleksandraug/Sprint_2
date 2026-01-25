@@ -19,7 +19,7 @@ public class Apple extends Food implements Discountable {
 
     @Override
     public int getDiscount() {
-        if (Colour.RED==getColour()){
+        if (Colour.RED.equals(getColour())){
             return Discount.RED_APPLE_PERCENT;
         }else {
             return Discount.NO_DISCOUNT_PERCENT;
